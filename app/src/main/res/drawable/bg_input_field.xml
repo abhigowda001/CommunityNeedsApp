@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- The inside color of the text box (White) -->
+    <solid android:color="#FFFFFF" />
+
+    <!-- This gives it the nice rounded corners -->
+    <corners android:radius="12dp" />
+
+    <!-- This gives it a subtle light-gray border -->
+    <stroke
+        android:width="1dp"
+        android:color="#E0E0E0" />
+</shape>

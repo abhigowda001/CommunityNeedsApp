@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="green_primary">#326B4D</color>
+    <color name="green_dark">#1B4332</color>
+    <color name="green_light">#52B788</color>
+
+    <color name="gold_accent">#E6B800</color>
+    <color name="gold_light">#FFF3E0</color>
+    <color name="gold_border">#F4A261</color>
+
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_hint">#757575</color>
+
+    <!-- UI Elements -->
+    <color name="border_gray">#E0E0E0</color>
+    <color name="red_remove">#F44336</color>
+
+    <!-- Status & Priority Colors -->
+    <color name="priority_low">#4CAF50</color>
+    <color name="priority_medium">#FFC107</color>
+    <color name="priority_high">#F44336</color>
+    <color name="success_green">#E8F5E9</color>
+    <color name="success_border">#4CAF50</color>
+</resources>

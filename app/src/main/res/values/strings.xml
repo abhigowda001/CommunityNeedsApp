@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CommunityNeedsApp</string>
+    <!-- Replace with your actual Web Client ID from Google Cloud Console / google-services.json if needed -->
+    <string name="default_web_client_id">969567040234-2ddidsae9d60eqg54qkbui6f4dotrdmr.apps.googleusercontent.com</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
